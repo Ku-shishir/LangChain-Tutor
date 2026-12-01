@@ -1,0 +1,20 @@
+1. model = ChatGoogleGenerativeAI(model="gemini-flash-lite-latest")
+
+2. model = ChatGoogleGenerativeAI(model='gemini-flash-latest')
+
+3. model = GoogleGenerativeAIEmbeddings(model="models/text-embedding-004")
+
+4. model = ChatGroq(model="llama-3.3-70b-versatile")
+
+5. model = ChatGroq(model="llama-3.1-8b-instant")
+
+6. model =  HuggingFaceEmbeddings(model_name = "sentence-transformers/all-MiniLM-L6-v2")
+
+7. model = HuggingFaceEndpoint(repo_id="HuggingFaceH4/zephyr-7b-beta",task="text-generation",max_new_tokens=10,temperature=0.1)
+
+8. model = ChatOllama(model="llama3.2")
+
+9. model = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
+
+10. model = OllamaEmbeddings(model="embeddinggemma")
+
